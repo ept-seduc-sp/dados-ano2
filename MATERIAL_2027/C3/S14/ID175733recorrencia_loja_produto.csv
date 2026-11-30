@@ -1,0 +1,5 @@
+﻿par_lojas_produto,loja_com_procura_nao_atendida,loja_com_saldo_elevado,produto,intervalo,unidades_nao_atendidas_no_intervalo,dias_coincidentes_de_falta_e_saldo_elevado,fechamentos_semanais_acima_referencia
+L3_L4_P01,L3,L4,P01,06/10 a 02/11/2025,191,14,4
+L3_L4_P01,L3,L4,P01,03/11 a 30/11/2025,124,9,3
+L5_L2_P03,L5,L2,P03,06/10 a 02/11/2025,62,8,3
+L5_L2_P03,L5,L2,P03,03/11 a 30/11/2025,61,11,4
